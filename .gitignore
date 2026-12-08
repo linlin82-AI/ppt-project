@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.pdf
+*.pptx
+*.html
+.DS_Store
+Thumbs.db
