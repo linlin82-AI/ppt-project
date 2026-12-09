@@ -1,0 +1,15 @@
+<Slide style={{width:1280,height:720,padding:'48px 40px',backgroundColor:'#FFFFFF',fontFamily:'Microsoft YaHei',flexDirection:'column'}}><Box style={{width:'100%',height:6,backgroundColor:'#1E4FA8',marginBottom:12,flexShrink:0}}></Box><Text style={{fontSize:15,color:'#1E4FA8',fontWeight:'bold',textAlign:'right',lineHeight:1.35,marginBottom:4}}>04 研究脉络</Text><Text style={{fontSize:36,color:'#1A2230',fontWeight:'bold',textAlign:'left',lineHeight:1.35,marginBottom:10}}>研究演进三阶段</Text><Box style={{width:'100%',height:2,backgroundColor:'#D6DCE5',marginBottom:18,flexShrink:0}}></Box><Box style={{flex:1,width:'100%',justifyContent:'flex-start'}}><Box style={{width:'100%',alignItems:'center'}}><svg width={1100} height={220} viewBox='0 0 1100 220'>
+<line x1='60' y1='60' x2='1040' y2='60' stroke='#1E4FA8' strokeWidth='4'/>
+<circle cx='200' cy='60' r='14' fill='#D9534F'/>
+<circle cx='550' cy='60' r='14' fill='#D9534F'/>
+<circle cx='900' cy='60' r='14' fill='#D9534F'/>
+<text x='110' y='120' fontSize='26' fill='#1E4FA8' fontWeight='bold'>萌芽试探期</text>
+<text x='110' y='156' fontSize='19' fill='#64748B'>2022–2023 上半年</text>
+<text x='72' y='190' fontSize='20' fill='#4A5568'>ChatGPT 对知识服务的影响</text>
+<text x='460' y='120' fontSize='26' fill='#1E4FA8' fontWeight='bold'>危机反思期</text>
+<text x='460' y='156' fontSize='19' fill='#64748B'>2023 下半年–2024</text>
+<text x='422' y='190' fontSize='20' fill='#4A5568'>版权、虚假信息与档案真实性</text>
+<text x='812' y='120' fontSize='26' fill='#1E4FA8' fontWeight='bold'>体系建构期</text>
+<text x='812' y='156' fontSize='19' fill='#64748B'>2025–2026</text>
+<text x='774' y='190' fontSize='20' fill='#4A5568'>可信归档、算法审计、协同治理</text>
+</svg></Box><Box style={{width:'100%',backgroundColor:'#E8EFF8',borderRadius:6,padding:'12px 18px',marginTop:14}}><Text style={{fontSize:22,color:'#1E4FA8',fontWeight:'bold',textAlign:'center',lineHeight:1.35}}>核心阵地：《档案学通讯》《档案学研究》；Archival Science、Records Management Journal</Text></Box></Box><Box style={{width:'100%',flexDirection:'row',justifyContent:'space-between',marginTop:14,flexShrink:0}}><Text style={{fontSize:13,color:'#64748B',fontWeight:'normal',textAlign:'left',lineHeight:1.35}}>AIGC 档案治理 · 系统性文献综述</Text><Text style={{fontSize:15,color:'#1E4FA8',fontWeight:'bold',textAlign:'left',lineHeight:1.35}}>19</Text></Box></Slide>
