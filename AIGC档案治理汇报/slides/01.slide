@@ -1,0 +1,29 @@
+<Slide style={{ width: 1280, height: 720, padding: 0, background: '#FFFFFF', fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 8, left: 0, width: 460, height: 712, background: '#0E3F8C' }} />
+  <Box style={{ position: 'absolute', top: 96, left: 60, width: 340, height: 4, background: '#3D7BD9' }} />
+  <Box style={{ position: 'absolute', top: 124, left: 60, width: 340 }}>
+    <Text style={{ fontSize: 18, color: '#9FC2F0', lineHeight: 1.6, letterSpacing: 2 }}>文献综述 · 课程汇报</Text>
+    <Text style={{ fontSize: 15, color: '#7FA5DC', lineHeight: 1.6, marginTop: 8 }}>RESEARCH  REVIEW  REPORT</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 640, left: 60, width: 340 }}>
+    <Text style={{ fontSize: 16, color: '#9FC2F0', lineHeight: 1.7 }}>研究脉络 / 核心议题 / 未来展望</Text>
+    <Text style={{ fontSize: 14, color: '#6E96CF', lineHeight: 1.6, marginTop: 6 }}>图情档学科 · 生成式人工智能交叉议题</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 132, left: 516, width: 704 }}>
+    <Text style={{ fontSize: 22, color: '#3D7BD9', fontWeight: 'bold', lineHeight: 1.4, letterSpacing: 1 }}>AIGC ARCHIVAL GOVERNANCE</Text>
+    <Text style={{ fontSize: 62, color: '#1A2230', fontWeight: 'bold', lineHeight: 1.25, marginTop: 18 }}>AIGC 档案治理</Text>
+    <Box style={{ width: 96, height: 5, background: '#D9534F', marginTop: 24 }} />
+    <Text style={{ fontSize: 31, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.35, marginTop: 22 }}>研究脉络、核心议题与未来展望</Text>
+    <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.6, marginTop: 18 }}>基于中英文核心文献的系统性综述，梳理 2022—2026 年研究演进，识别四大核心议题与现有局限。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 604, left: 516, width: 704, flexDirection: 'row', alignItems: 'center', gap: 20 }}>
+    <Box style={{ width: 4, height: 46, background: '#1E4FA8' }} />
+    <Box>
+      <Text style={{ fontSize: 17, color: '#1A2230', fontWeight: 'bold', lineHeight: 1.5 }}>汇报人：kkyes</Text>
+      <Text style={{ fontSize: 14, color: '#4A5568', lineHeight: 1.5, marginTop: 2 }}>2026 年 12 月 · 汇报时长约 50 分钟</Text>
+    </Box>
+  </Box>
+</Slide>
